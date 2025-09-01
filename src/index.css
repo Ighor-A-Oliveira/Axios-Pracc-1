@@ -1,0 +1,19 @@
+/* @font-face {
+  font-family: Blinker;
+  src: url('./assets/fonts/Blinker/Blinker-Regular.ttf');
+} */
+@import url('https://fonts.googleapis.com/css2?family=Blinker:wght@100;200;300;400;600;700;800;900&family=Roboto+Slab:wght@100..900&display=swap');
+
+html, body {
+  padding: 0px;
+  margin: 0px;
+  outline: none;
+  border: none;
+  line-height: 1;
+  box-sizing: border-box;
+}
+
+@import "tailwindcss";
+@theme {
+  --font-blinker: Blinker, sans-serif;
+}
